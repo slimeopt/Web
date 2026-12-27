@@ -7,4 +7,4 @@ compatibility_date = "2025-01-01"
 # then bind it to this Worker as SCRIPTS, or paste id below.
 [[kv_namespaces]]
 binding = "SCRIPTS"
-id = "PASTE_YOUR_KV_NAMESPACE_ID_HERE"
+id = "44d4007739b44731ab5631452f63d1c0"
