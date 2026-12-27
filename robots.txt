@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /raw/
+Disallow: /hub/
+Disallow: /key/

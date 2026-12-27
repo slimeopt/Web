@@ -1,0 +1,10 @@
+name = "slime-protect"
+main = "src/index.mjs"
+compatibility_date = "2025-01-01"
+
+# Free KV storage. Create once in Cloudflare dashboard:
+# Workers & Pages -> KV -> Create namespace (name: SCRIPTS)
+# then bind it to this Worker as SCRIPTS, or paste id below.
+[[kv_namespaces]]
+binding = "SCRIPTS"
+id = "PASTE_YOUR_KV_NAMESPACE_ID_HERE"
